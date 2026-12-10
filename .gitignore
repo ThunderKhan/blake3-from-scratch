@@ -1,0 +1,29 @@
+# Rust build artifacts (including side quests)
+target/
+
+# Rust compiler backup files
+**/*.rs.bk
+
+# Debugging artifacts
+*.pdb
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows artifacts
+Thumbs.db
+Desktop.ini
+
+# macOS artifacts
+.DS_Store
+
+# Log files
+*.log
