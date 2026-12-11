@@ -1,6 +1,9 @@
 # Rust build artifacts (including side quests)
 target/
 
+# Generated BLAKE3 test inputs
+input_*.bin
+
 # Rust compiler backup files
 **/*.rs.bk
 
